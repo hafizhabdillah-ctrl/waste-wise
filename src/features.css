@@ -1,0 +1,309 @@
+[data-ww-class~="features-page"] {
+  @apply ![flex-direction:column];
+}
+
+[data-ww-class~="features-page"] [data-ww-class~="page-title"] {
+  @apply ![color:#17392c];
+}
+
+[data-ww-class~="features-page"] [data-ww-class~="page-title"] [data-ww-class~="serif-accent"] {
+  @apply ![color:#50785e];
+}
+
+[data-ww-class~="features-hero"] {
+  @apply [position:relative] [overflow:hidden] [background:radial-gradient(ellipse_at_82%_34%,_rgba(166,_201,_140,_0.17),_transparent_34%),_#e8eee1];
+}
+
+[data-ww-class~="features-hero-inner"] {
+  @apply [display:grid] [grid-template-columns:1.15fr_0.65fr] [gap:80px] [align-items:center] [min-height:490px] [padding-block:73px];
+}
+
+[data-ww-class~="features-hero-copy"] {
+  @apply ![flex-direction:column] [align-items:flex-start];
+}
+
+[data-ww-class~="features-hero"] [data-ww-class~="page-title"] {
+  @apply [max-width:720px];
+}
+
+[data-ww-class~="features-hero"] [data-ww-class~="page-lede"] {
+  @apply [max-width:550px];
+}
+
+[data-ww-class~="features-contact-link"] {
+  @apply [margin-top:25px];
+}
+
+[data-ww-class~="features-hero-aside"] {
+  @apply [position:relative] [display:flex] [min-height:300px] ![flex-direction:column] [justify-content:space-between] [padding:23px] [overflow:hidden] ![color:#eef4e9] [background:#193d2e];
+}
+
+[data-ww-class~="features-aside-index"] {
+  @apply [position:relative] [z-index:1] ![color:rgba(235,_244,_224,_0.64)] [font-size:11px] [letter-spacing:1.4px];
+}
+
+[data-ww-class~="features-aside-copy"] {
+  @apply [position:relative] [z-index:1] [max-width:245px] ![color:#eff4e9] [font-family:"DM_Serif_Display",_Georgia,_serif] [font-size:26px] [line-height:1.35];
+}
+
+[data-ww-class~="features-aside-orbit"] {
+  @apply [position:absolute] [right:-42px] [bottom:-129px] [display:flex] [width:280px] [height:280px] [align-items:center] [justify-content:center] [border:1px_solid_rgba(220,_239,_199,_0.13)] [border-radius:50%];
+}
+
+[data-ww-class~="features-aside-ring"] {
+  @apply [position:absolute] [width:77%] [height:77%] [border:1px_solid_rgba(220,_239,_199,_0.15)] [border-radius:50%];
+}
+
+[data-ww-class~="features-aside-ring"]:nth-child(2) {
+  @apply [width:52%] [height:52%];
+}
+
+[data-ww-class~="features-aside-core"] {
+  @apply [display:flex] [width:40px] [height:40px] [align-items:center] [justify-content:center] [border-radius:50%] ![color:#153528] [background:var(--lime)] [font-family:"DM_Serif_Display",_Georgia,_serif] [font-size:22px];
+}
+
+[data-ww-class~="features-overview"] {
+  @apply ![flex-direction:column] [padding-block:94px_103px];
+}
+
+[data-ww-class~="features-section-heading"] {
+  @apply [display:flex] [align-items:end] [justify-content:space-between] [gap:45px];
+}
+
+[data-ww-class~="features-section-heading"] > [data-ww-class~="ww-inherit"] {
+  @apply ![flex-direction:column];
+}
+
+[data-ww-class~="features-heading-note"] {
+  @apply [max-width:300px] [margin-bottom:5px] ![color:#78877c] [font-size:14px] [line-height:1.8];
+}
+
+[data-ww-class~="features-grid"] {
+  @apply [display:grid] [grid-template-columns:repeat(6,_minmax(0,_1fr))] [gap:16px] [margin-top:44px];
+}
+
+[data-ww-class~="features-grid"] > [data-ww-class~="feature-card"] {
+  @apply [grid-column:span_2] [min-height:245px];
+}
+
+[data-ww-class~="features-grid"] > [data-ww-class~="feature-card"]:nth-child(4) {
+  @apply [grid-column:2_/_span_2];
+}
+
+[data-ww-class~="features-grid"] [data-ww-class~="feature-card-title"] {
+  @apply [margin-top:25px] [font-size:19px];
+}
+
+[data-ww-class~="dashboard-section"] {
+  @apply [padding-block:95px] [background:#edf0e7];
+}
+
+[data-ww-class~="dashboard-section-inner"] {
+  @apply [display:grid] [grid-template-columns:0.82fr_1.18fr] [gap:65px] [align-items:center];
+}
+
+[data-ww-class~="dashboard-section-copy"] {
+  @apply ![flex-direction:column];
+}
+
+[data-ww-class~="dashboard-section-description"] {
+  @apply [max-width:400px] [margin-top:18px] ![color:#738178] [font-size:14px] [line-height:1.85];
+}
+
+[data-ww-class~="dashboard-benefits"] {
+  @apply ![flex-direction:column] [margin-top:25px] [border-top:1px_solid_#d5ddd1];
+}
+
+[data-ww-class~="dashboard-benefit"] {
+  @apply [display:flex] [align-items:flex-start] [gap:12px] [padding-block:14px] [border-bottom:1px_solid_#d5ddd1] ![color:#536b5b] [font-size:12px] [line-height:1.6];
+}
+
+[data-ww-class~="dashboard-benefit-mark"] {
+  @apply ![color:#78927a] [font-size:10px] [letter-spacing:0.7px];
+}
+
+[data-ww-class~="dashboard-preview"] {
+  @apply [display:flex] ![flex-direction:column] [gap:22px] [padding:24px] [border:1px_solid_#d9e2d4] [background:#f8f8f2] [box-shadow:0_16px_42px_rgba(37,_64,_44,_0.07)];
+}
+
+[data-ww-class~="dashboard-topbar"],
+[data-ww-class~="dashboard-brand"],
+[data-ww-class~="dashboard-connected"],
+[data-ww-class~="dashboard-stat-top"],
+[data-ww-class~="dashboard-alert"] {
+  @apply [display:flex] [align-items:center];
+}
+
+[data-ww-class~="dashboard-topbar"],
+[data-ww-class~="dashboard-stat-top"],
+[data-ww-class~="dashboard-alert"] {
+  @apply [justify-content:space-between];
+}
+
+[data-ww-class~="dashboard-brand"] {
+  @apply [gap:8px];
+}
+
+[data-ww-class~="dashboard-brand-mark"] {
+  @apply [display:flex] [width:24px] [height:24px] [align-items:center] [justify-content:center] [border-radius:50%] ![color:#eef5e5] [background:#24543b] [font-family:"DM_Serif_Display",_Georgia,_serif] [font-size:15px];
+}
+
+[data-ww-class~="dashboard-brand-name"] {
+  @apply ![color:#274536] [font-size:13px] [font-weight:600];
+}
+
+[data-ww-class~="dashboard-connected"] {
+  @apply [gap:6px] ![color:#5d8a64] [font-size:9px] [font-weight:700] [letter-spacing:0.7px];
+}
+
+[data-ww-class~="dashboard-connected-dot"] {
+  @apply [width:6px] [height:6px] [border-radius:50%] [background:#7bb37b] [box-shadow:0_0_0_3px_rgba(123,_179,_123,_0.13)];
+}
+
+[data-ww-class~="dashboard-heading"] {
+  @apply [display:flex] [align-items:end] [justify-content:space-between] [gap:12px];
+}
+
+[data-ww-class~="dashboard-heading"] > [data-ww-class~="ww-inherit"] {
+  @apply ![flex-direction:column];
+}
+
+[data-ww-class~="dashboard-eyebrow"] {
+  @apply ![color:#8a9b8b] [font-size:9px] [letter-spacing:1px];
+}
+
+[data-ww-class~="dashboard-title"] {
+  @apply [margin-top:7px] ![color:#244535] [font-size:22px] [font-weight:600] [letter-spacing:-0.5px];
+}
+
+[data-ww-class~="dashboard-date"] {
+  @apply [padding:6px_8px] ![color:#748a78] [background:#edf2e8] [font-size:9px] [letter-spacing:0.7px];
+}
+
+[data-ww-class~="dashboard-stats"] {
+  @apply [display:grid] [grid-template-columns:1fr_1fr] [gap:11px];
+}
+
+[data-ww-class~="dashboard-stat"] {
+  @apply [display:flex] ![flex-direction:column] [gap:14px] [padding:14px] [border:1px_solid_#e1e7dc] [background:#fff];
+}
+
+[data-ww-class~="dashboard-stat-top"] {
+  @apply ![color:#829182] [font-size:9px] [font-weight:700] [letter-spacing:0.7px];
+}
+
+[data-ww-class~="dashboard-stat-icon"] {
+  @apply [display:flex] [width:22px] [height:22px] [align-items:center] [justify-content:center] [border-radius:50%] ![color:#567d60] [background:#edf4e7] [font-size:12px];
+}
+
+[data-ww-class~="dashboard-stat-value"] {
+  @apply ![color:#355342] [font-size:14px] [font-weight:600];
+}
+
+[data-ww-class~="dashboard-meter"] {
+  @apply [height:5px] [overflow:hidden] [border-radius:6px] [background:#edf0e9];
+}
+
+[data-ww-class~="dashboard-meter-fill"] {
+  @apply [height:100%] [border-radius:inherit] [background:#9dc58c];
+}
+
+[data-ww-class~="organic-fill"] {
+  @apply [width:56%];
+}
+
+[data-ww-class~="nonorganic-fill"] {
+  @apply [width:37%] [background:#95b9a2];
+}
+
+[data-ww-class~="dashboard-stat-foot"] {
+  @apply ![color:#8a968a] [font-size:10px];
+}
+
+[data-ww-class~="dashboard-alert"] {
+  @apply [gap:12px] [padding:12px] [border:1px_solid_#e1e7dc] [background:#f4f6ef];
+}
+
+[data-ww-class~="dashboard-alert-icon"] {
+  @apply [display:flex] [width:25px] [height:25px] [flex:0_0_auto] [align-items:center] [justify-content:center] [border-radius:50%] ![color:#6a805a] [background:#e6efd9] [font-size:13px];
+}
+
+[data-ww-class~="dashboard-alert-copy"] {
+  @apply [display:flex] [flex:1] ![flex-direction:column] [gap:4px];
+}
+
+[data-ww-class~="dashboard-alert-title"] {
+  @apply ![color:#425f4c] [font-size:11px] [font-weight:600];
+}
+
+[data-ww-class~="dashboard-alert-caption"] {
+  @apply ![color:#8a968a] [font-size:10px];
+}
+
+[data-ww-class~="dashboard-alert-arrow"] {
+  @apply ![color:#7c9677] [font-size:14px];
+}
+
+[data-ww-class~="feature-heading-link"] {
+  @apply [display:flex] [align-items:center] [gap:12px] [padding-bottom:7px] ![color:#496c51] [font-size:13px];
+}
+
+@media (max-width: 900px) {
+  [data-ww-class~="features-hero-inner"] {
+    @apply [grid-template-columns:1fr_0.7fr] [gap:35px];
+  }
+
+  [data-ww-class~="dashboard-section-inner"] {
+    @apply [grid-template-columns:1fr] [gap:38px];
+  }
+}
+
+@media (max-width: 650px) {
+  [data-ww-class~="features-hero-inner"] {
+    @apply [grid-template-columns:1fr] [gap:30px] [padding-block:64px_45px];
+  }
+
+  [data-ww-class~="features-hero"] [data-ww-class~="page-title"] {
+    @apply [font-size:47px];
+  }
+
+  [data-ww-class~="features-hero-aside"] {
+    @apply [min-height:210px];
+  }
+
+  [data-ww-class~="features-overview"],
+  [data-ww-class~="dashboard-section"] {
+    @apply [padding-block:67px];
+  }
+
+  [data-ww-class~="features-section-heading"] {
+    @apply [align-items:flex-start] ![flex-direction:column] [gap:15px];
+  }
+
+  [data-ww-class~="features-grid"] {
+    @apply [grid-template-columns:1fr] [gap:12px] [margin-top:28px];
+  }
+
+  [data-ww-class~="features-grid"] > [data-ww-class~="feature-card"],
+  [data-ww-class~="features-grid"] > [data-ww-class~="feature-card"]:nth-child(4) {
+    @apply [grid-column:auto] [min-height:210px];
+  }
+
+  [data-ww-class~="dashboard-preview"] {
+    @apply [gap:18px] [padding:16px];
+  }
+
+  [data-ww-class~="dashboard-stats"] {
+    @apply [gap:8px];
+  }
+
+  [data-ww-class~="dashboard-stat"] {
+    @apply [gap:11px] [padding:11px_9px];
+  }
+
+  [data-ww-class~="feature-heading"] {
+    @apply [align-items:flex-start] ![flex-direction:column] [gap:18px];
+  }
+}
+
+

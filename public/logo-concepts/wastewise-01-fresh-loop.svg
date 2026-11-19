@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" role="img" aria-labelledby="title desc">
+  <title id="title">WasteWise logo concept 1: Fresh Loop</title>
+  <desc id="desc">A circular sorting loop surrounding a fresh leaf beside the WasteWise wordmark.</desc>
+  <g fill="none" stroke="#17392c" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M75 26a39 39 0 0 0-40 24" stroke-width="5"/>
+    <path d="m29 42 6 10 11-2" stroke-width="5"/>
+    <path d="M45 77a39 39 0 0 0 48 9" stroke-width="5"/>
+    <path d="m91 96 3-12-11-3" stroke-width="5"/>
+    <path d="M105 64a39 39 0 0 0-15-38" stroke-width="5"/>
+    <path d="m101 25-11 1-2 11" stroke-width="5"/>
+  </g>
+  <path d="M68 73c-1-18 12-29 31-31-1 19-12 31-31 31Z" fill="#9bcf72"/>
+  <path d="M67 77c8-11 16-18 27-25" fill="none" stroke="#17392c" stroke-linecap="round" stroke-width="3"/>
+  <text x="140" y="77" fill="#17392c" font-family="DM Sans, Arial, sans-serif" font-size="43" font-weight="700" letter-spacing="-2">WasteWise</text>
+  <text x="143" y="103" fill="#66806c" font-family="DM Sans, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="3">SMARTER SORTING, THOUGHTFULLY</text>
+</svg>

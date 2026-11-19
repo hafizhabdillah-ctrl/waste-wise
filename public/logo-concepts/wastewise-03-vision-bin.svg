@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" role="img" aria-labelledby="title desc">
+  <title id="title">WasteWise logo concept 3: Vision Bin</title>
+  <desc id="desc">A minimal smart-bin outline with a vision sensor and a leaf indicator beside the WasteWise wordmark.</desc>
+  <path d="M37 39h67l-5 61H42l-5-61Z" fill="none" stroke="#17392c" stroke-linejoin="round" stroke-width="5"/>
+  <path d="M31 34h79v10H31z" fill="#17392c"/>
+  <rect x="61" y="22" width="20" height="8" rx="4" fill="#17392c"/>
+  <circle cx="71" cy="26" r="2" fill="#a9d77c"/>
+  <path d="M58 67c0-10 7-17 17-17 0 10-7 17-17 17Z" fill="#a9d77c"/>
+  <path d="M57 71c6-7 11-11 18-15" fill="none" stroke="#17392c" stroke-linecap="round" stroke-width="2.5"/>
+  <path d="M51 79v10m40-10v10" stroke="#9bb19b" stroke-linecap="round" stroke-width="3"/>
+  <text x="145" y="77" fill="#17392c" font-family="DM Sans, Arial, sans-serif" font-size="43" font-weight="700" letter-spacing="-2">WasteWise</text>
+  <text x="148" y="103" fill="#66806c" font-family="DM Sans, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="3">VISION-POWERED SORTING</text>
+</svg>

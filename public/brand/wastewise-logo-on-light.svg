@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" role="img" aria-label="WasteWise">
+  
+  <g transform="translate(16 16)">
+    <rect width="64" height="64" rx="16" fill="#c8ef78"/>
+    <path d="M13 51C13 28.5 28.5 13 51 13 51 35.5 35.5 51 13 51Z" fill="#102c23"/>
+    <path d="M13 51 8.5 55.5" stroke="#102c23" stroke-width="4" stroke-linecap="round"/>
+    <path d="M46.5 17.5 39 25M25 39 17.5 46.5" stroke="#c8ef78" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="32" cy="32" r="7.5" fill="#c8ef78"/>
+    <circle cx="32" cy="32" r="3.5" fill="#102c23"/>
+  </g>
+  <text x="96" y="62" font-family="DM Sans, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.6"><tspan fill="#102c23">Waste</tspan><tspan fill="#3f8a4f">Wise</tspan></text>
+</svg>

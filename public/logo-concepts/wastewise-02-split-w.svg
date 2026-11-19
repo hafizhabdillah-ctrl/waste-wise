@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" role="img" aria-labelledby="title desc">
+  <title id="title">WasteWise logo concept 2: Split W</title>
+  <desc id="desc">A two-tone W mark representing the organic and non-organic sorting streams beside the WasteWise wordmark.</desc>
+  <rect x="18" y="16" width="104" height="104" rx="26" fill="#17392c"/>
+  <path d="m39 43 14 55 17-34 17 34 15-55" fill="none" stroke="#d7e8c7" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+  <path d="m70 64 17 34 15-55" fill="none" stroke="#a9d77c" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+  <circle cx="87" cy="38" r="5" fill="#a9d77c"/>
+  <text x="145" y="77" fill="#17392c" font-family="DM Sans, Arial, sans-serif" font-size="43" font-weight="700" letter-spacing="-2">WasteWise</text>
+  <text x="148" y="103" fill="#66806c" font-family="DM Sans, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="3">TWO STREAMS. ONE SMARTER BIN.</text>
+</svg>
