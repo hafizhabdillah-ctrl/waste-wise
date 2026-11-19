@@ -5,7 +5,6 @@ import FeaturesPage from "./pages/FeaturesPage.jsx";
 import HomePage from "./pages/HomePage.jsx";
 import { Header, pages } from "./components/navigation.jsx";
 import { SiteFooter } from "./components/SiteFooter.jsx";
-import { View } from "./components/primitives.jsx";
 import { LanguageProvider } from "./i18n.jsx";
 
 function currentPage() {
@@ -24,20 +23,19 @@ export default function App() {
 
   return (
     <LanguageProvider>
-    <View className="app-shell">
-      <Header page={page} />
-      {page === "features" ? (
-        <FeaturesPage />
-      ) : page === "about" ? (
-        <AboutPage />
-      ) : page === "contact" ? (
-        <ContactPage />
-      ) : (
-        <HomePage />
-      )}
-      <SiteFooter />
-    </View>
+      <div className="min-h-screen overflow-x-clip bg-cream">
+        <Header page={page} />
+        {page === "features" ? (
+          <FeaturesPage />
+        ) : page === "about" ? (
+          <AboutPage />
+        ) : page === "contact" ? (
+          <ContactPage />
+        ) : (
+          <HomePage />
+        )}
+        <SiteFooter />
+      </div>
     </LanguageProvider>
   );
 }
-

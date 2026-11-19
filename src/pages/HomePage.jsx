@@ -1,97 +1,111 @@
 import { BinIllustration } from "../components/BinIllustration.jsx";
 import { FeatureCard } from "../components/FeatureCard.jsx";
-import { PageLink } from "../components/navigation.jsx";
 import { ProductCallout } from "../components/SiteFooter.jsx";
-import { Text, View } from "../components/primitives.jsx";
+import { Accent, Button, Kicker, PageLink, SectionTitle, wrap } from "../components/ui.jsx";
 import { useLanguage } from "../i18n.jsx";
 
 const homeFeatureIcons = ["↘", "◉", "◒"];
+const sectionAccent = "text-sage tracking-[-1.7px]";
 
 function Step({ number, title, description }) {
   return (
-    <View className="step-row">
-      <Text className="step-number">{number}</Text>
-      <View className="step-copy">
-        <Text as="h3" className="step-title">{title}</Text>
-        <Text className="step-description">{description}</Text>
-      </View>
-      <Text className="step-arrow" aria-hidden="true">↗</Text>
-    </View>
+    <div className="grid grid-cols-[45px_1fr_20px] items-start gap-3 border-b border-[#dce2d8] py-[23px]">
+      <span className="pt-[3px] text-[11px] tracking-[0.8px] text-[#859486]">{number}</span>
+      <div>
+        <h3 className="mb-1.5 text-base font-semibold text-[#284736]">{title}</h3>
+        <p className="text-[13px] leading-[1.6] text-[#7d897f]">{description}</p>
+      </div>
+      <span aria-hidden="true" className="text-[15px] text-[#8ca681]">
+        ↗
+      </span>
+    </div>
   );
 }
 
 export default function HomePage() {
-  const { t } = useLanguage();
-  const h = t.home;
+  const h = useLanguage().t.home;
   return (
-    <View as="main">
-      <View className="hero-section">
-        <View className="hero-copy">
-          <View className="eyebrow">
-            <View className="eyebrow-dot" />
-            <Text>{h.eyebrow}</Text>
-          </View>
-          <Text as="h1" className="hero-title">
+    <main>
+      <section className="relative grid min-h-[620px] grid-cols-[1fr_1.08fr] items-center overflow-hidden bg-forest bg-[radial-gradient(ellipse_at_75%_48%,rgba(52,94,69,0.42),transparent_38%)] px-[max(calc((100vw-1320px)/2),40px)] pb-[76px] pt-16 text-[#f4f6ed] tablet:min-h-[570px] tablet:grid-cols-[1fr_0.9fr] tablet:px-7 mobile:flex mobile:min-h-0 mobile:flex-col mobile:items-stretch mobile:px-5 mobile:pb-12 mobile:pt-[54px]">
+        {/* decorative rings */}
+        <div className="pointer-events-none absolute -right-[170px] -top-[340px] h-[740px] w-[740px] rounded-full border border-[rgba(216,238,192,0.055)]" />
+        <div className="pointer-events-none absolute bottom-[-450px] right-[9%] h-[650px] w-[650px] rounded-full border border-[rgba(216,238,192,0.07)]" />
+
+        <div className="relative z-[2] max-w-[530px] mobile:mx-auto mobile:w-[min(100%,500px)]">
+          <p className="flex items-center gap-[9px] text-xs font-semibold uppercase tracking-[1.4px] text-[#adc1ad]">
+            <span className="h-[7px] w-[7px] flex-none rounded-full bg-lime" />
+            {h.eyebrow}
+          </p>
+          <h1 className="mb-[18px] mt-[25px] text-[clamp(54px,6.2vw,82px)] font-medium leading-[0.99] tracking-[-5.2px] tablet:text-[62px] mobile:mt-[22px] mobile:text-[clamp(53px,15vw,76px)] mobile:tracking-[-4px]">
             {h.heroA}
-            <Text className="serif-accent">{h.heroAccentA}</Text>
-            {"\n"}{h.heroB}
-            <Text className="serif-accent">{h.heroAccentB}</Text>
-          </Text>
-          <Text className="hero-description">
+            <Accent>{h.heroAccentA}</Accent>
+            <br />
+            {h.heroB}
+            <Accent>{h.heroAccentB}</Accent>
+          </h1>
+          <p className="max-w-[414px] text-base leading-[1.85] text-[rgba(244,246,237,0.69)] mobile:max-w-[450px] mobile:text-[15px]">
             {h.heroDescription}
-          </Text>
-          <View className="hero-actions">
-            <PageLink page="features" className="button button-light">
-              <Text>{h.exploreFeatures}</Text>
-              <Text className="arrow" aria-hidden="true">↗</Text>
+          </p>
+          <div className="mt-[31px] flex items-center gap-[26px]">
+            <Button page="features" variant="light">
+              {h.exploreFeatures}
+            </Button>
+            <PageLink page="contact" className="flex items-center gap-3 text-[13px] text-[#eef4e8]">
+              <span>{h.letsTalk}</span>
+              <span aria-hidden="true" className="text-lg text-lime">
+                →
+              </span>
             </PageLink>
-            <PageLink page="contact" className="text-link">
-              <Text>{h.letsTalk}</Text>
-              <Text aria-hidden="true">→</Text>
-            </PageLink>
-          </View>
-          <View className="hero-note">
-            <View className="note-line" />
-            <Text>{h.heroNote}</Text>
-          </View>
-        </View>
+          </div>
+          <p className="mt-[47px] flex items-center gap-[11px] text-xs text-[rgba(244,246,237,0.48)] mobile:mt-7">
+            <span className="h-px w-[25px] flex-none bg-lime/70" />
+            {h.heroNote}
+          </p>
+        </div>
+
         <BinIllustration />
-        <View className="hero-index">
-          <Text>01</Text>
-          <View className="index-line" />
-          <Text>04</Text>
-        </View>
-      </View>
 
-      <View className="intro-section content-wrap">
-        <View className="section-heading">
-          <Text className="section-kicker">{h.introKicker}</Text>
-          <Text as="h2" className="section-title">
+        <div className="absolute bottom-8 right-[max(calc((100vw-1320px)/2),40px)] flex items-center gap-[9px] text-[10px] tracking-[1px] text-[rgba(241,245,233,0.55)] tablet:right-7 mobile:bottom-[17px] mobile:right-5">
+          <span className="text-lime">01</span>
+          <span className="h-px w-[25px] bg-[rgba(241,245,233,0.31)]" />
+          <span>04</span>
+        </div>
+      </section>
+
+      <section
+        className={`${wrap} grid grid-cols-[1.1fr_0.7fr] items-end gap-[100px] pb-[108px] pt-[117px] tablet:gap-[50px] mobile:grid-cols-1 mobile:gap-[25px] mobile:py-[76px]`}
+      >
+        <div>
+          <Kicker>{h.introKicker}</Kicker>
+          <SectionTitle>
             {h.introTitle}
-            <Text className="serif-accent dark-accent">{h.introAccent}</Text>
-          </Text>
-        </View>
-        <Text className="intro-copy">
+            <Accent className={sectionAccent}>{h.introAccent}</Accent>
+          </SectionTitle>
+        </div>
+        <p className="mb-[5px] max-w-[395px] text-[15px] leading-[1.9] text-[#738178] mobile:text-sm">
           {h.introCopy}
-        </Text>
-      </View>
+        </p>
+      </section>
 
-      <View className="feature-section">
-        <View className="content-wrap">
-          <View className="feature-heading">
-            <View className="feature-heading-copy">
-              <Text className="section-kicker">{h.featureKicker}</Text>
-              <Text as="h2" className="section-title feature-title">
+      <section className="bg-mist pb-[106px] pt-[93px] mobile:py-[75px]">
+        <div className={wrap}>
+          <div className="flex items-end justify-between gap-10 mobile:flex-col mobile:items-start mobile:gap-[18px]">
+            <div>
+              <Kicker>{h.featureKicker}</Kicker>
+              <SectionTitle className="max-w-[610px]">
                 {h.featureTitle}
-                <Text className="serif-accent">{h.featureAccent}</Text>
-              </Text>
-            </View>
-            <PageLink page="features" className="feature-heading-link">
-              <Text>{h.seeAllFeatures}</Text>
-              <Text aria-hidden="true">↗</Text>
+                <Accent className="text-lime tracking-[-1.7px]">{h.featureAccent}</Accent>
+              </SectionTitle>
+            </div>
+            <PageLink
+              page="features"
+              className="flex items-center gap-3 pb-[7px] text-[13px] text-[#496c51]"
+            >
+              <span>{h.seeAllFeatures}</span>
+              <span aria-hidden="true">↗</span>
             </PageLink>
-          </View>
-          <View className="feature-grid">
+          </div>
+          <div className="mt-[52px] grid grid-cols-3 gap-[18px] mobile:mt-8 mobile:grid-cols-1 mobile:gap-3">
             {h.features.map((feature, index) => (
               <FeatureCard
                 key={index}
@@ -101,27 +115,29 @@ export default function HomePage() {
                 icon={homeFeatureIcons[index]}
               />
             ))}
-          </View>
-        </View>
-      </View>
+          </div>
+        </div>
+      </section>
 
-      <View className="process-section content-wrap">
-        <View className="process-intro">
-          <Text className="section-kicker">{h.processKicker}</Text>
-          <Text as="h2" className="section-title">
-            {h.processTitle}{"\n"}
-            <Text className="serif-accent dark-accent">{h.processAccent}</Text>
-          </Text>
-        </View>
-        <View className="steps-list">
+      <section
+        className={`${wrap} grid grid-cols-[0.8fr_1fr] gap-[100px] py-[118px] tablet:gap-[50px] mobile:grid-cols-1 mobile:gap-9 mobile:py-[76px]`}
+      >
+        <div className="self-start">
+          <Kicker>{h.processKicker}</Kicker>
+          <SectionTitle>
+            {h.processTitle}
+            <br />
+            <Accent className={sectionAccent}>{h.processAccent}</Accent>
+          </SectionTitle>
+        </div>
+        <div className="border-t border-[#dce2d8]">
           {h.steps.map((step, index) => (
             <Step key={index} number={`0${index + 1}`} {...step} />
           ))}
-        </View>
-      </View>
+        </div>
+      </section>
 
       <ProductCallout />
-    </View>
+    </main>
   );
 }
-
