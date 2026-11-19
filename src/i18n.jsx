@@ -6,7 +6,7 @@ export const languages = ["id", "en"];
 const en = {
   meta: {
     description:
-      "Meet WasteWise: a smarter automatic bin that uses computer vision to sort organic and non-organic waste.",
+      "WasteWise: the smart bin that uses computer vision to sort organic and non-organic waste.",
   },
   nav: {
     home: "Home",
@@ -16,163 +16,121 @@ const en = {
     mainLabel: "Main navigation",
     languageLabel: "Language",
   },
-  bin: {
-    illustrationLabel: "Illustration of the WasteWise sorting bin",
+  common: {
     organic: "Organic",
-    organicCaption: "Back to the earth",
     nonOrganic: "Non-organic",
-    nonOrganicCaption: "Sorted for tomorrow",
-    status: "READY TO SORT",
-    caption: "Seeing waste differently",
+    learnMore: "Learn more",
   },
   home: {
-    eyebrow: "Smarter sorting starts here",
-    heroA: "A little ",
-    heroAccentA: "smarter.",
-    heroB: "A lot ",
-    heroAccentB: "greener.",
-    heroDescription:
-      "Meet the automatic bin that uses computer vision to tell organic waste from non-organic — helping every throw land in the right place.",
-    exploreFeatures: "Explore the features",
-    letsTalk: "Let’s talk",
-    heroNote: "Thoughtful technology for everyday habits.",
-    introKicker: "Waste, meet wise",
-    introTitle: "Sorting shouldn’t ",
-    introAccent: "be a guessing game.",
-    introCopy:
-      "WasteWise brings a more considered approach to waste sorting. Computer vision helps identify what you’re throwing away, so organic and non-organic waste can go where they belong.",
-    featureKicker: "The thoughtful bin",
-    featureTitle: "Designed to make ",
-    featureAccent: "good habits easier.",
-    seeAllFeatures: "See all features",
-    features: [
-      {
-        title: "Automatic sorting",
-        description: "Organic and non-organic waste are directed into their respective compartments.",
-      },
-      {
-        title: "Computer vision",
-        description: "The bin uses visual recognition to help identify the type of waste.",
-      },
-      {
-        title: "Compartment fullness",
-        description: "Keep an eye on how full the waste compartments are getting.",
-      },
+    heroTitle: "Sorts itself.",
+    heroTag: "The smart sorting bin",
+    heroCta: "Explore",
+    heroImageAlt: "The WasteWise bin, a stainless steel cylinder with a camera on its top arm",
+    statementA: "It sees what you throw away.",
+    statementB: "Then puts it where it belongs.",
+    highlightsLabel: "Highlights",
+    highlights: [
+      // U+2011 non-breaking hyphen keeps "non‑organic" on one line.
+      "Its camera tells organic from non‑organic.",
+      "One lid. Two sides. Always the right one.",
+      "Knows when it’s full. So you don’t have to check.",
+      "Your bin’s status, right on your phone.",
     ],
-    processKicker: "How it works",
-    processTitle: "Three steps.",
-    processAccent: "Less second-guessing.",
+    prev: "Previous",
+    next: "Next",
+    goTo: "Go to highlight",
+    closerTitle: "Take a closer look.",
+    viewsLabel: "Choose a view",
+    views: { angle: "Angle", front: "Front", top: "Top" },
+    viewAlts: {
+      angle: "WasteWise bin seen from an angle",
+      front: "WasteWise bin seen from the front",
+      top: "Close-up of the WasteWise lid and camera arm",
+    },
+    stepsTitle: "Three steps. No guessing.",
     steps: [
-      { title: "Drop it in", description: "Dispose of your waste as usual." },
-      { title: "Let vision take a look", description: "Computer vision helps identify the type of waste." },
-      { title: "Sorted thoughtfully", description: "The bin directs it to the organic or non-organic compartment." },
+      { title: "Drop it in.", body: "Throw it away, just like always." },
+      { title: "It takes a look.", body: "Computer vision works out what type of waste it is." },
+      { title: "Sorted.", body: "The lid tips it into the right compartment." },
     ],
   },
+  dashboard: {
+    connected: "Connected",
+    title: "Your bin at a glance",
+    fullness: "Fullness",
+    alert: "Organic is almost full",
+    note: "Illustrative preview",
+  },
   features: {
-    kicker: "Made for a smarter sort",
-    title: "Meet the features behind ",
-    lede: "From computer vision to a connected dashboard, each feature helps make waste sorting simpler to understand and easier to manage.",
-    talkToUs: "Talk to us",
-    asideCopy: "Thoughtful tools for the everyday journey from waste to wiser habits.",
-    overviewKicker: "What it can do",
-    overviewTitle: "Five features. ",
-    overviewAccent: "One smarter bin.",
-    overviewNote: "See how sorting, status, and updates work together in one considered experience.",
+    name: "Features",
+    title: "Five features. One smart bin.",
+    lede: "Everything WasteWise does, in plain words.",
+    imageAlt: "The WasteWise bin seen from an angle",
     list: [
       {
         title: "Auto sort",
-        description:
-          "WasteWise automatically routes recognized waste into the organic or non-organic compartment, making sorting part of the everyday routine.",
+        body: "Recognized waste goes straight into the organic or non‑organic compartment.",
       },
       {
-        title: "Computer Vision",
-        description:
-          "A camera-based vision system examines an item and helps identify which waste stream it belongs in.",
+        title: "Computer vision",
+        body: "A camera looks at each item and works out where it belongs.",
       },
       {
         title: "Compartment fullness",
-        description:
-          "Check the fullness of each compartment so you can tell when organic or non-organic waste is ready to be emptied.",
+        body: "See how full each compartment is, any time.",
       },
       {
-        title: "Blynk Dashboard",
-        description:
-          "A connected dashboard gives you a quick view of the bin’s available status and compartment fullness information.",
+        title: "Blynk dashboard",
+        body: "Status and fullness, all in one place.",
       },
       {
         title: "Notifications",
-        description:
-          "Receive a timely heads-up when the bin needs attention, such as when a compartment is getting full.",
+        body: "Get a heads-up when a compartment is nearly full.",
       },
     ],
-    dashboardKicker: "Connected, at a glance",
-    dashboardTitle: "Your bin’s status, ",
-    dashboardAccent: "in one place.",
-    dashboardDescription:
-      "The Blynk Dashboard is designed to give you a clear view of compartment fullness. Notifications can help you know when it’s time to check on your bin.",
-    benefits: [
-      "View organic and non-organic compartment status",
-      "Get notified when the bin may need attention",
-    ],
-    preview: {
-      label: "Illustrative WasteWise Blynk Dashboard preview",
-      connected: "CONNECTED",
-      eyebrow: "BLYNK / DEVICE OVERVIEW",
-      title: "Your bin at a glance",
-      live: "LIVE VIEW",
-      organic: "ORGANIC",
-      nonOrganic: "NON-ORGANIC",
-      status: "Bin status",
-      fullness: "Compartment fullness",
-      alertTitle: "Notifications keep you in the loop",
-      alertCaption: "Illustrative dashboard preview",
+    notification: {
+      app: "WasteWise",
+      time: "now",
+      first: "Organic side is almost full.",
+      second: "Non-organic compartment was emptied.",
     },
   },
   about: {
-    kicker: "A more thoughtful everyday",
-    title: "We believe better sorting starts with ",
-    accent: "better understanding.",
-    lede: "WasteWise is rethinking the everyday bin with a simple idea: when sorting is easier, it can become a more natural part of daily life.",
-    quote: "“Small decisions,\nsmarter by design.”",
-    caption: "THE WASTEWISE IDEA",
-    principlesKicker: "What guides us",
+    name: "About",
+    title: "Better sorting starts with better understanding.",
+    lede: "We’re rethinking the everyday bin with one idea: when sorting is easy, it becomes a habit.",
+    quote: "Small decisions. Smarter by design.",
+    quoteCaption: "The WasteWise idea",
+    imageAlt: "The WasteWise bin seen from the front",
+    principlesTitle: "What guides us.",
     principles: [
       {
-        title: "Clarity over complexity",
-        body: "Sorting should feel intuitive. We use computer vision to help distinguish organic from non-organic waste.",
+        title: "Clarity over complexity.",
+        body: "Sorting should feel obvious. Computer vision does the hard part.",
       },
       {
-        title: "Technology with purpose",
-        body: "Smart features matter most when they solve a real, everyday challenge in a practical way.",
+        title: "Technology with purpose.",
+        body: "Smart features only matter when they solve a real, everyday problem.",
       },
       {
-        title: "Better, one habit at a time",
-        body: "Making the right choice easier can help people build more thoughtful routines around waste.",
+        title: "One habit at a time.",
+        body: "Make the right choice easy, and better routines follow.",
       },
     ],
   },
   contact: {
-    kicker: "Let’s make a difference",
-    title: "Good ideas start with ",
-    accent: "a conversation.",
-    lede: "Curious about WasteWise? We’d love to hear what you think, answer your questions, or explore how smarter sorting could fit your space.",
-    sayHello: "Say hello",
-    hint: "Replace this placeholder with your preferred contact email.",
-    asideTitle: "Better sorting is a conversation worth having.",
-    asideFoot: "Thoughtful technology. Everyday impact.",
-    bottomA: "Have a question or an idea?",
-    bottomB: "We’re listening.",
+    name: "Contact",
+    title: "Let’s talk.",
+    lede: "Questions, ideas, or want to see WasteWise in your space? We’d love to hear from you.",
+    emailLabel: "Email us",
+    imageAlt: "Close-up of the WasteWise camera arm above the lid",
   },
   callout: {
-    kicker: "A better kind of bin",
-    title: "Ready to see waste ",
-    accent: "in a new light?",
-    button: "Connect with us",
+    title: "Ready to see waste in a new light?",
+    button: "Get in touch",
   },
   footer: {
-    tagline: "A smarter way to sort.\nA more thoughtful way forward.",
-    explore: "Explore",
-    note: "Thoughtfully sorting toward a greener everyday.",
+    tagline: "A smarter way to sort.",
     madeFor: "Made for a more mindful future.",
   },
 };
@@ -180,7 +138,7 @@ const en = {
 const id = {
   meta: {
     description:
-      "Kenali WasteWise: tempat sampah otomatis yang lebih cerdas, memakai computer vision untuk memilah sampah organik dan anorganik.",
+      "WasteWise: tempat sampah pintar yang memakai computer vision untuk memilah sampah organik dan anorganik.",
   },
   nav: {
     home: "Beranda",
@@ -190,168 +148,125 @@ const id = {
     mainLabel: "Navigasi utama",
     languageLabel: "Bahasa",
   },
-  bin: {
-    illustrationLabel: "Ilustrasi tempat sampah pemilah WasteWise",
+  common: {
     organic: "Organik",
-    organicCaption: "Kembali ke bumi",
     nonOrganic: "Anorganik",
-    nonOrganicCaption: "Dipilah untuk esok",
-    status: "SIAP MEMILAH",
-    caption: "Melihat sampah dengan cara baru",
+    learnMore: "Selengkapnya",
   },
   home: {
-    eyebrow: "Memilah lebih cerdas dimulai di sini",
-    heroA: "Sedikit lebih ",
-    heroAccentA: "cerdas.",
-    heroB: "Jauh lebih ",
-    heroAccentB: "hijau.",
-    heroDescription:
-      "Kenali tempat sampah otomatis yang memakai computer vision untuk membedakan sampah organik dan anorganik — agar setiap buangan masuk ke tempat yang tepat.",
-    exploreFeatures: "Jelajahi fiturnya",
-    letsTalk: "Mari bicara",
-    heroNote: "Teknologi yang bijak untuk kebiasaan sehari-hari.",
-    introKicker: "Sampah, kenalkan bijak",
-    introTitle: "Memilah sampah tak seharusnya ",
-    introAccent: "jadi tebak-tebakan.",
-    introCopy:
-      "WasteWise menghadirkan cara memilah sampah yang lebih matang. Computer vision membantu mengenali apa yang Anda buang, sehingga sampah organik dan anorganik masuk ke tempatnya masing-masing.",
-    featureKicker: "Tempat sampah yang bijak",
-    featureTitle: "Dirancang agar ",
-    featureAccent: "kebiasaan baik lebih mudah.",
-    seeAllFeatures: "Lihat semua fitur",
-    features: [
+    heroTitle: "Pilah sendiri.",
+    heroTag: "Tempat sampah pemilah pintar",
+    heroCta: "Jelajahi",
+    heroImageAlt: "Tempat sampah WasteWise, tabung baja tahan karat dengan kamera di lengan atasnya",
+    statementA: "Ia melihat sampah Anda.",
+    statementB: "Lalu menaruhnya di tempatnya.",
+    highlightsLabel: "Sorotan",
+    highlights: [
+      "Kamera pembeda organik dan anorganik.",
+      "Satu tutup. Dua sisi. Selalu yang tepat.",
+      "Tahu kapan penuh. Anda tak perlu mengecek.",
+      "Statusnya, langsung di ponsel Anda.",
+    ],
+    prev: "Sebelumnya",
+    next: "Berikutnya",
+    goTo: "Buka sorotan",
+    closerTitle: "Lihat lebih dekat.",
+    viewsLabel: "Pilih tampilan",
+    views: { angle: "Samping", front: "Depan", top: "Atas" },
+    viewAlts: {
+      angle: "Tempat sampah WasteWise dilihat dari samping",
+      front: "Tempat sampah WasteWise dilihat dari depan",
+      top: "Tampilan dekat tutup dan lengan kamera WasteWise",
+    },
+    stepsTitle: "Tiga langkah. Tanpa ragu.",
+    steps: [
+      { title: "Masukkan.", body: "Buang sampah Anda, seperti biasa." },
+      { title: "Ia melihat.", body: "Computer vision mengenali jenis sampahnya." },
+      { title: "Terpilah.", body: "Tutup memiringkannya ke bilik yang tepat." },
+    ],
+  },
+  dashboard: {
+    connected: "Terhubung",
+    title: "Status sekilas",
+    fullness: "Kepenuhan",
+    alert: "Organik hampir penuh",
+    note: "Ilustrasi pratinjau",
+  },
+  features: {
+    name: "Fitur",
+    title: "Lima fitur. Satu alat pintar.",
+    lede: "Kemampuan WasteWise, secara sederhana.",
+    imageAlt: "Tempat sampah WasteWise dilihat dari samping",
+    list: [
       {
-        title: "Pemilahan otomatis",
-        description: "Sampah organik dan anorganik diarahkan ke bilik masing-masing.",
+        title: "Pilah otomatis",
+        body: "Sampah yang dikenali langsung masuk ke bilik organik atau anorganik.",
       },
       {
         title: "Computer vision",
-        description: "Tempat sampah memakai pengenalan visual untuk membantu mengenali jenis sampah.",
+        body: "Kamera melihat setiap benda dan menentukan tempatnya.",
       },
       {
-        title: "Keterpenuhan bilik",
-        description: "Pantau seberapa penuh bilik-bilik sampah.",
-      },
-    ],
-    processKicker: "Cara kerjanya",
-    processTitle: "Tiga langkah.",
-    processAccent: "Tanpa ragu lagi.",
-    steps: [
-      { title: "Masukkan sampah", description: "Buang sampah Anda seperti biasa." },
-      { title: "Biarkan kamera melihat", description: "Computer vision membantu mengenali jenis sampah." },
-      { title: "Terpilah dengan cermat", description: "Tempat sampah mengarahkannya ke bilik organik atau anorganik." },
-    ],
-  },
-  features: {
-    kicker: "Dibuat untuk memilah lebih cerdas",
-    title: "Kenali fitur-fitur di balik ",
-    lede: "Dari computer vision hingga dasbor yang terhubung, setiap fitur membuat pemilahan sampah lebih mudah dipahami dan dikelola.",
-    talkToUs: "Hubungi kami",
-    asideCopy: "Alat yang bijak untuk perjalanan sehari-hari dari sampah menuju kebiasaan yang lebih baik.",
-    overviewKicker: "Apa yang bisa dilakukan",
-    overviewTitle: "Lima fitur. ",
-    overviewAccent: "Satu tempat sampah cerdas.",
-    overviewNote: "Lihat bagaimana pemilahan, status, dan pembaruan bekerja bersama dalam satu pengalaman yang utuh.",
-    list: [
-      {
-        title: "Pemilahan otomatis",
-        description:
-          "WasteWise otomatis mengarahkan sampah yang dikenali ke bilik organik atau anorganik, sehingga memilah jadi bagian dari rutinitas.",
-      },
-      {
-        title: "Computer Vision",
-        description:
-          "Sistem penglihatan berbasis kamera memeriksa benda dan membantu menentukan jenis sampahnya.",
-      },
-      {
-        title: "Keterpenuhan bilik",
-        description:
-          "Cek tingkat kepenuhan setiap bilik, sehingga Anda tahu kapan sampah organik atau anorganik siap dikosongkan.",
+        title: "Kepenuhan bilik",
+        body: "Cek seberapa penuh setiap bilik, kapan saja.",
       },
       {
         title: "Dasbor Blynk",
-        description:
-          "Dasbor yang terhubung memberi gambaran cepat tentang status tempat sampah dan tingkat kepenuhan bilik.",
+        body: "Status dan kepenuhan, di satu layar.",
       },
       {
         title: "Notifikasi",
-        description:
-          "Dapatkan pemberitahuan tepat waktu saat tempat sampah perlu diperhatikan, misalnya ketika bilik hampir penuh.",
+        body: "Dapatkan pemberitahuan saat bilik hampir penuh.",
       },
     ],
-    dashboardKicker: "Terhubung, sekilas pandang",
-    dashboardTitle: "Status tempat sampah, ",
-    dashboardAccent: "dalam satu layar.",
-    dashboardDescription:
-      "Dasbor Blynk dirancang untuk menampilkan tingkat kepenuhan bilik dengan jelas. Notifikasi membantu Anda tahu kapan harus memeriksa tempat sampah.",
-    benefits: [
-      "Lihat status bilik organik dan anorganik",
-      "Dapatkan notifikasi saat tempat sampah perlu diperhatikan",
-    ],
-    preview: {
-      label: "Ilustrasi pratinjau Dasbor Blynk WasteWise",
-      connected: "TERHUBUNG",
-      eyebrow: "BLYNK / RINGKASAN PERANGKAT",
-      title: "Tempat sampah Anda sekilas",
-      live: "LANGSUNG",
-      organic: "ORGANIK",
-      nonOrganic: "ANORGANIK",
-      status: "Status bilik",
-      fullness: "Kepenuhan bilik",
-      alertTitle: "Notifikasi membuat Anda tetap tahu",
-      alertCaption: "Ilustrasi pratinjau dasbor",
+    notification: {
+      app: "WasteWise",
+      time: "baru saja",
+      first: "Bilik organik hampir penuh.",
+      second: "Bilik anorganik sudah dikosongkan.",
     },
   },
   about: {
-    kicker: "Keseharian yang lebih bijak",
-    title: "Kami percaya pemilahan yang baik berawal dari ",
-    accent: "pemahaman yang baik.",
-    lede: "WasteWise memikirkan ulang tempat sampah sehari-hari dengan satu ide sederhana: ketika memilah lebih mudah, ia bisa menjadi bagian alami dari keseharian.",
-    quote: "“Keputusan kecil,\ncerdas sejak dirancang.”",
-    caption: "IDE DI BALIK WASTEWISE",
-    principlesKicker: "Yang memandu kami",
+    name: "Tentang",
+    title: "Memilah yang baik dimulai dari pemahaman.",
+    lede: "Kami memikirkan ulang tempat sampah sehari-hari dengan satu ide: saat memilah itu mudah, ia menjadi kebiasaan.",
+    quote: "Keputusan kecil. Dirancang cerdas.",
+    quoteCaption: "Ide di balik WasteWise",
+    imageAlt: "Tempat sampah WasteWise dilihat dari depan",
+    principlesTitle: "Yang memandu kami.",
     principles: [
       {
-        title: "Jelas, bukan rumit",
-        body: "Memilah harus terasa intuitif. Kami memakai computer vision untuk membantu membedakan sampah organik dan anorganik.",
+        title: "Jelas, bukan rumit.",
+        body: "Memilah harus terasa jelas. Kamera yang kerjakan bagian sulit.",
       },
       {
-        title: "Teknologi yang bertujuan",
-        body: "Fitur pintar paling berarti saat menyelesaikan tantangan nyata sehari-hari dengan cara yang praktis.",
+        title: "Teknologi yang bertujuan.",
+        body: "Fitur pintar baru berarti jika memecahkan masalah sehari-hari.",
       },
       {
-        title: "Lebih baik, satu kebiasaan demi satu",
-        body: "Membuat pilihan yang tepat jadi lebih mudah membantu orang membangun rutinitas yang lebih bijak terhadap sampah.",
+        title: "Satu kebiasaan demi satu.",
+        body: "Buat pilihan tepat jadi mudah, kebiasaan baik pun mengikuti.",
       },
     ],
   },
   contact: {
-    kicker: "Mari membuat perbedaan",
-    title: "Ide bagus berawal dari ",
-    accent: "sebuah percakapan.",
-    lede: "Penasaran dengan WasteWise? Kami ingin mendengar pendapat Anda, menjawab pertanyaan, atau membahas bagaimana pemilahan cerdas bisa cocok untuk tempat Anda.",
-    sayHello: "Sapa kami",
-    hint: "Ganti placeholder ini dengan email kontak pilihan Anda.",
-    asideTitle: "Pemilahan yang lebih baik layak dibicarakan.",
-    asideFoot: "Teknologi yang bijak. Dampak sehari-hari.",
-    bottomA: "Punya pertanyaan atau ide?",
-    bottomB: "Kami mendengarkan.",
+    name: "Kontak",
+    title: "Mari bicara.",
+    lede: "Ada pertanyaan, ide, atau ingin WasteWise di tempat Anda? Kami senang mendengarnya.",
+    emailLabel: "Kirim email",
+    imageAlt: "Tampilan dekat lengan kamera WasteWise di atas tutup",
   },
   callout: {
-    kicker: "Tempat sampah yang lebih baik",
-    title: "Siap melihat sampah ",
-    accent: "dari sudut pandang baru?",
-    button: "Terhubung dengan kami",
+    title: "Siap melihat sampah dari sisi baru?",
+    button: "Hubungi kami",
   },
   footer: {
-    tagline: "Cara memilah yang lebih cerdas.\nLangkah ke depan yang lebih bijak.",
-    explore: "Jelajahi",
-    note: "Memilah dengan cermat menuju keseharian yang lebih hijau.",
+    tagline: "Cara memilah yang lebih cerdas.",
     madeFor: "Dibuat untuk masa depan yang lebih sadar.",
   },
 };
 
-const dictionaries = { en, id };
+export const dictionaries = { en, id };
 
 function initialLanguage() {
   try {
@@ -386,4 +301,32 @@ export function LanguageProvider({ children }) {
 
 export function useLanguage() {
   return useContext(LanguageContext);
+}
+
+/**
+ * Renders visible text in every language at once, stacked in one grid cell, and
+ * hides all but the active one. The box is always sized to the longest
+ * translation, so switching language never moves, wraps or resizes anything.
+ *
+ *   <T>{(d) => d.home.heroTitle}</T>
+ *
+ * Use plain `t` (from useLanguage) only for attributes such as alt/aria-label,
+ * which don't affect layout.
+ */
+export function T({ children: render }) {
+  const { lang } = useLanguage();
+  return (
+    <span className="inline-grid">
+      {languages.map((code) => (
+        <span
+          key={code}
+          lang={code}
+          aria-hidden={code === lang ? undefined : true}
+          className={`[grid-area:1/1] ${code === lang ? "" : "invisible"}`}
+        >
+          {render(dictionaries[code])}
+        </span>
+      ))}
+    </span>
+  );
 }

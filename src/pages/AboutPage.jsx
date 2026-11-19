@@ -1,75 +1,63 @@
-import { ProductCallout } from "../components/SiteFooter.jsx";
-import { Kicker, PageAccent, PageLede, PageTitle, wrap } from "../components/ui.jsx";
-import { useLanguage } from "../i18n.jsx";
-
-const ring = "absolute rounded-full border";
-
-function Principle({ number, title, children }) {
-  return (
-    <div className="border-t border-[#cdd7c9] pt-[19px]">
-      <span className="text-[11px] tracking-[1px] text-[#8d9c8d]">{number}</span>
-      <h2 className="mb-2.5 mt-[17px] text-[19px] font-semibold tracking-[-0.4px] text-[#244535]">
-        {title}
-      </h2>
-      <p className="max-w-[310px] text-[13px] leading-[1.8] text-[#78867b]">{children}</p>
-    </div>
-  );
-}
+import { Callout } from "../components/SiteFooter.jsx";
+import { Display, Eyebrow, Headline, Lede, ProductImage, Tile, wrap } from "../components/ui.jsx";
+import { T, useLanguage } from "../i18n.jsx";
 
 export default function AboutPage() {
-  const a = useLanguage().t.about;
+  const { t } = useLanguage();
   return (
-    <main className="bg-cream">
-      <section className={`${wrap} pb-[78px] pt-[92px] mobile:pb-[55px] mobile:pt-[69px]`}>
-        <Kicker>{a.kicker}</Kicker>
-        <PageTitle>
-          {a.title}
-          <PageAccent>{a.accent}</PageAccent>
-        </PageTitle>
-        <PageLede>{a.lede}</PageLede>
+    <main>
+      <section className={`${wrap} pb-[clamp(56px,7vw,96px)] pt-[clamp(64px,9vw,120px)] text-center`}>
+        <Eyebrow>
+          <T>{(d) => d.about.name}</T>
+        </Eyebrow>
+        <Display className="mx-auto mt-2 max-w-[1000px] text-[clamp(40px,5.8vw,80px)]">
+          <T>{(d) => d.about.title}</T>
+        </Display>
+        <Lede className="mx-auto mt-6 max-w-[640px]">
+          <T>{(d) => d.about.lede}</T>
+        </Lede>
+      </section>
 
-        <div className="relative mt-16 flex min-h-[330px] items-center justify-between overflow-hidden bg-[#183b2d] bg-[radial-gradient(circle_at_75%_45%,rgba(164,199,144,0.15),transparent_25%)] px-[70px] py-[49px] text-[#f0f4e9] mobile:mt-[42px] mobile:min-h-[370px] mobile:flex-col mobile:items-start mobile:p-[27px]">
-          <div className="relative z-[1]">
-            <p className="font-serif text-[72px] leading-none text-[rgba(203,236,163,0.95)] mobile:text-[57px]">
-              W
+      <section className={wrap}>
+        <Tile className="grid min-h-[680px] grid-cols-2 items-center tablet:grid-cols-1 mobile:min-h-0">
+          <div className="p-14 tablet:p-8 tablet:pb-0 mobile:p-7 mobile:pb-0">
+            <p className="text-[clamp(34px,4.4vw,60px)] font-semibold leading-[1.08] tracking-[-0.035em] text-ink">
+              <T>{(d) => d.about.quote}</T>
             </p>
-            <p className="mt-[22px] whitespace-pre-line font-serif text-[30px] leading-[1.25] mobile:mt-[11px] mobile:text-2xl">
-              {a.quote}
-            </p>
-            <p className="mt-5 text-[10px] tracking-[1.5px] text-[rgba(239,244,231,0.58)] mobile:mt-3">
-              {a.caption}
+            <p className="mt-6 text-[15px] text-graphite">
+              <T>{(d) => d.about.quoteCaption}</T>
             </p>
           </div>
-          <div
-            aria-hidden="true"
-            className="relative flex h-[260px] w-[260px] shrink-0 items-center justify-center mobile:absolute mobile:-bottom-[27px] mobile:-right-[30px] mobile:origin-bottom-right mobile:scale-[0.66]"
-          >
-            <div className={`${ring} h-[245px] w-[245px] border-[rgba(219,239,201,0.27)]`} />
-            <div
-              className={`${ring} h-[174px] w-[174px] border-dashed border-[rgba(219,239,201,0.37)]`}
+          <div className="flex h-full max-h-[680px] items-end justify-center pt-10 tablet:h-[520px] mobile:h-[420px]">
+            <ProductImage
+              src="/images/bin-front.webp"
+              alt={t.about.imageAlt}
+              className="h-full w-auto object-contain"
             />
-            <div className={`${ring} h-[105px] w-[105px] border-[rgba(219,239,201,0.58)]`} />
-            <div className="flex h-[52px] w-[52px] items-center justify-center rounded-full bg-lime font-serif text-[26px] text-forest">
-              W
+          </div>
+        </Tile>
+      </section>
+
+      <section className={`${wrap} pt-[clamp(88px,11vw,150px)]`}>
+        <Headline>
+          <T>{(d) => d.about.principlesTitle}</T>
+        </Headline>
+        <div className="mt-12 grid grid-cols-3 gap-10 tablet:grid-cols-1 tablet:gap-8 mobile:mt-8">
+          {[0, 1, 2].map((i) => (
+            <div key={i} className="border-t border-line pt-6">
+              <span className="text-sm font-semibold text-leaf">0{i + 1}</span>
+              <h3 className="mt-4 text-[24px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
+                <T>{(d) => d.about.principles[i].title}</T>
+              </h3>
+              <p className="mt-3 text-[17px] leading-[1.5] text-graphite">
+                <T>{(d) => d.about.principles[i].body}</T>
+              </p>
             </div>
-          </div>
+          ))}
         </div>
       </section>
 
-      <section className="bg-mist pb-24 pt-[77px] mobile:py-[65px]">
-        <div className={wrap}>
-          <Kicker>{a.principlesKicker}</Kicker>
-          <div className="mt-[33px] grid grid-cols-3 gap-11 mobile:mt-8 mobile:grid-cols-1 mobile:gap-[23px]">
-            {a.principles.map((principle, index) => (
-              <Principle key={index} number={`0${index + 1}`} title={principle.title}>
-                {principle.body}
-              </Principle>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <ProductCallout />
+      <Callout />
     </main>
   );
 }

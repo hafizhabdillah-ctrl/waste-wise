@@ -23,7 +23,7 @@ export default function App() {
 
   return (
     <LanguageProvider>
-      <div className="min-h-screen overflow-x-clip bg-cream">
+      <div className="min-h-screen overflow-x-clip bg-white">
         <Header page={page} />
         {page === "features" ? (
           <FeaturesPage />

@@ -1,8 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="WasteWise">
-  <rect width="64" height="64" rx="16" fill="#c8ef78"/>
-  <path d="M13 51C13 28.5 28.5 13 51 13 51 35.5 35.5 51 13 51Z" fill="#102c23"/>
-  <path d="M13 51 8.5 55.5" stroke="#102c23" stroke-width="4" stroke-linecap="round"/>
-  <path d="M46.5 17.5 39 25M25 39 17.5 46.5" stroke="#c8ef78" stroke-width="2.2" stroke-linecap="round"/>
-  <circle cx="32" cy="32" r="7.5" fill="#c8ef78"/>
-  <circle cx="32" cy="32" r="3.5" fill="#102c23"/>
+  <rect width="64" height="64" rx="15" fill="#1f7a4c"/>
+  <path d="M19.5 22.5V13.5h25v9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="13.5" r="6" fill="#fff"/>
+  <circle cx="32" cy="14.3" r="2.4" fill="#1f7a4c"/>
+  <rect x="14" y="23" width="36" height="5" rx="2.5" fill="#fff"/>
+  <path d="M17 31h13.5v21.5H21a4 4 0 0 1-4-4z" fill="#c8ef78"/>
+  <path d="M33.5 31H47v17.5a4 4 0 0 1-4 4h-9.5z" fill="#fff"/>
+  <path d="M19.8 47.8c0-5.6 3.4-9.3 8.2-9.3 0 5.6-3.4 9.3-8.2 9.3z" fill="#1f7a4c"/>
+  <path d="M19.8 47.8l4.6-4.9" stroke="#c8ef78" stroke-width="1.1" stroke-linecap="round"/>
 </svg>
