@@ -1,7 +1,7 @@
 import { Display, Eyebrow, Lede, ProductImage, Tile, wrap } from "../components/ui.jsx";
 import { T, useLanguage } from "../i18n.jsx";
 
-const email = "lorem@ipsum.com";
+const email = "main.hafizh@gmail.com";
 
 export default function ContactPage() {
   const { t } = useLanguage();
