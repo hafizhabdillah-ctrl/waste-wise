@@ -25,7 +25,7 @@ const en = {
     heroTitle: "Sorts itself.",
     heroTag: "The smart sorting bin",
     heroCta: "Explore",
-    heroImageAlt: "The WasteWise bin, a stainless steel cylinder with a camera on its top arm",
+    heroImageAlt: "The WasteWise prototype, a stainless steel bin with a servo-driven lid and an ESP32 board",
     statementA: "It sees what you throw away.",
     statementB: "Then puts it where it belongs.",
     highlightsLabel: "Highlights",
@@ -45,7 +45,7 @@ const en = {
     viewAlts: {
       angle: "WasteWise bin seen from an angle",
       front: "WasteWise bin seen from the front",
-      top: "Close-up of the WasteWise lid and camera arm",
+      top: "Close-up of the WasteWise lid and its servo",
     },
     stepsTitle: "Three steps. No guessing.",
     steps: [
@@ -123,7 +123,7 @@ const en = {
     title: "Let’s talk.",
     lede: "Questions, ideas, or want to see WasteWise in your space? We’d love to hear from you.",
     emailLabel: "Email us",
-    imageAlt: "Close-up of the WasteWise camera arm above the lid",
+    imageAlt: "Close-up of the servo that tilts the WasteWise lid",
   },
   callout: {
     title: "Ready to see waste in a new light?",
@@ -157,7 +157,7 @@ const id = {
     heroTitle: "Pilah sendiri.",
     heroTag: "Tempat sampah pemilah pintar",
     heroCta: "Jelajahi",
-    heroImageAlt: "Tempat sampah WasteWise, tabung baja tahan karat dengan kamera di lengan atasnya",
+    heroImageAlt: "Prototipe WasteWise, tempat sampah baja tahan karat dengan tutup bergerak servo dan papan ESP32",
     statementA: "Ia melihat sampah Anda.",
     statementB: "Lalu menaruhnya di tempatnya.",
     highlightsLabel: "Sorotan",
@@ -176,7 +176,7 @@ const id = {
     viewAlts: {
       angle: "Tempat sampah WasteWise dilihat dari samping",
       front: "Tempat sampah WasteWise dilihat dari depan",
-      top: "Tampilan dekat tutup dan lengan kamera WasteWise",
+      top: "Tampilan dekat tutup WasteWise dan servonya",
     },
     stepsTitle: "Tiga langkah. Tanpa ragu.",
     steps: [
@@ -254,7 +254,7 @@ const id = {
     title: "Mari bicara.",
     lede: "Ada pertanyaan, ide, atau ingin WasteWise di tempat Anda? Kami senang mendengarnya.",
     emailLabel: "Kirim email",
-    imageAlt: "Tampilan dekat lengan kamera WasteWise di atas tutup",
+    imageAlt: "Tampilan dekat servo penggerak tutup WasteWise",
   },
   callout: {
     title: "Siap melihat sampah dari sisi baru?",
